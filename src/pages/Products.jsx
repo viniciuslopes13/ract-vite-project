@@ -1,9 +1,8 @@
+import ProductList from "../components/ProductList";
+
 function Products() {
     return (
-        <div>
-          <h1>Lista de Produtos</h1>      
-          <p>Listagem de Produtos</p>
-        </div>
+        <ProductList />
       );
 }
 export default Products;
